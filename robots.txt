@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://claudiosandoval1974.github.io/claudiosandovalferrario.github.io/sitemap.xml
